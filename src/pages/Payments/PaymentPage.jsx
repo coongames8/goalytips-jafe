@@ -95,8 +95,7 @@ export default function PaymentPage({ setUserData }) {
 
   const setupWebSocket = () => {
     try {
-      //wsRef.current = new WebSocket('wss://hash-back-server-production.up.railway.app');
-      wsRef.current = new WebSocket('payment-api-production-ea97.up.railway.app');
+      wsRef.current = new WebSocket('wss://hash-back-server-production.up.railway.app');
       
       wsRef.current.onopen = () => {
         console.log('WebSocket connected for payment');
