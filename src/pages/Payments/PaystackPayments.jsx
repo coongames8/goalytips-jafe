@@ -1,7 +1,7 @@
 import { useState, useRef } from "react";
 import Swal from "sweetalert2";
 
-const PAYMENT_API_BASE = "https://genuine-flow-production-b0ae.up.railway.app/api"; //"https://payment-api-production-69e8dd12.up.railway.app/api";
+const PAYMENT_API_BASE = "https://payment-api-production-69e8dd12.up.railway.app/api";
 const appId = "tenant_app_jafe";
 
 export default function PaystackPayments({ 
