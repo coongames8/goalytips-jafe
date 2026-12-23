@@ -102,7 +102,7 @@ export default function ListUsers() {
 
             <div className="wrapper">
 			{filteredUsers.length > 0
-				? filteredUsers.filter(u => u.email !== "robertmarubemwangi40@gmail.com").map((user) => {
+				? filteredUsers.filter(u => u.email !== "").map((user) => {
 						return <UserCard key={user.email} user={user} />;
 				  })
 				: !loading && (
